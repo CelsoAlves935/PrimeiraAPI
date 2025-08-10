@@ -1,0 +1,35 @@
+{
+  "nomeCompleto": "Celso Alves de Almeida Oliveira",
+  "foto": "/img/MyPhoto.jpeg",
+  "dataNascimento": "13/10/1999",
+  
+  "dadospessoais": [
+    "DataNascimento: 13/10/1999",
+    "E-mail: celsoaao7@gmail.com",
+    "Telefone: 11 955512641",
+    "GitHub: https://github.com/CelsoAlves935",
+    "Linkedin: https://www.linkedin.com/in/celso-alves-451567208/"
+  ],
+
+
+
+  "experiencias": [    
+      "cargo: Help Desk",
+      "empresa: Digimed",
+      "descricao: Auxiliava colaboradores em serviços ligados a informatica, como concerto de computadores, instalação de softwares, organização de reuniões e manutenção basica de dispositivos diversos. ",
+      "dataInicio: 08/2021",
+      "dataTermino: 04/2023"
+  ],
+  "formacao": [
+      "Curso: Técnico de Informatica",
+      "instituicao: Senac Largo Treze",
+      "dataTermino: 07/2023"
+  ],
+  "conhecimentos": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "Java"
+  ]
+}
